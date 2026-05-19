@@ -73,7 +73,7 @@ xelatex -interaction=nonstopmode 星脉StarPulse-项目报告.tex
 
 ## 团队
 
-**修星星人** — 第XX届中国机器人及人工智能大赛 · 人工智能创新赛
+**修星星人** — 第二十八届中国机器人及人工智能大赛 · 人工智能创新赛
 
 ---
 
