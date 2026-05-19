@@ -1,0 +1,35 @@
+# Temp files
+~$*.docx
+~$*.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# MCP config
+.mcp.json
+
+# Temporary output
+temp_*.txt
+
+# Old PDF versions (keep only final)
+StarPulse.pdf
+StarPulse_v3.pdf
+星脉StarPulse-项目报告.pdf
+
+# Reference files from other teams
+参考1_*.docx
+参考2_*.docx
+参考3_*.docx
+附件：*.docx
+【项目报告】*.pdf
+
+# Excel data
+CRAIC_*.xlsx
